@@ -9,16 +9,7 @@ WL = WL;
 ---@param game GameServerHook
 ---@param addNewOrder fun(order: GameOrder) # Adds a game order, will be processed before any of the rest of the orders
 function Server_AdvanceTurn_Start(game, addNewOrder)
-    print("--------------------- Turn " .. tostring(game.Game.TurnNumber) .. " ---------------------")
-    print("Number of turns (logical): " .. tostring(game.Game.NumberOfTurns) .. " (" .. tostring(game.Game.NumberOfLogicalTurns) .. ")")
-    print("Current time: " .. (game.Game.ServerTime or "NIL"))
-    print("Last turn time: " .. (game.Game.LastTurnTime or "NIL"))
-    for pid, player in pairs(game.Game.PlayingPlayers) do
-        print("----- Player " .. player.DisplayName(nil, false) .. " [" .. tostring(pid) .. "] -----")
-        print("Last game speed: " .. tostring(player.LastGameSpeed))
-        print("Speed record base: " .. player.SpeedRecordBase)
-        print("Turn since:" .. player.TurnSince)
-    end
+
 end
 
 ---Server_AdvanceTurn_Order
