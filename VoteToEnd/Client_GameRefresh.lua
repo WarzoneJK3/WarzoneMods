@@ -1,5 +1,15 @@
-require("Annotations");
+---@type ModClientHook
+---@diagnostic disable-next-line: assign-type-mismatch
+Mod = Mod;
 
+---@type BaseUI
+UI = UI;
+
+---@type WL
+WL = WL;
+
+---Client_GameRefresh
+---@param game GameClientHook
 function Client_GameRefresh(game)
     if (game.Us == nil) then return; end -- dont show popups for spectators, since PlayerGameData isnt available for them, so popup cant be disabled
 

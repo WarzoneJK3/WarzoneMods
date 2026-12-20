@@ -1,5 +1,13 @@
-require("Annotations");
+---@type ModServerHook
+---@diagnostic disable-next-line: assign-type-mismatch
+Mod = Mod;
 
+---@type WL
+WL = WL;
+
+---Server_AdvanceTurn_Start hook
+---@param game GameServerHook
+---@param addOrder fun(order: GameOrder) # Adds a game order, will be processed before any of the rest of the orders
 function Server_AdvanceTurn_Start(game, addOrder)
     -- check that VTE is actually possible
     if (game.Settings.SinglePlayer or game.Settings.IsCoinsGame or game.Settings.IsTournamentLadderQuickmatchOrClanWar) then

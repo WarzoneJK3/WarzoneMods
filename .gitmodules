@@ -1,0 +1,3 @@
+[submodule "ModTemplates"]
+	path = ModTemplates
+	url = https://github.com/JustMe003/ModTemplates.git

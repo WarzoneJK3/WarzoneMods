@@ -1,5 +1,16 @@
-require("Annotations");
+---@type ModClientHook
+---@diagnostic disable-next-line: assign-type-mismatch
+Mod = Mod;
 
+---@type UI
+---@diagnostic disable-next-line: assign-type-mismatch
+UI = UI;
+
+---@type WL
+WL = WL;
+
+---Client_PresentConfigureUI hook
+---@param rootParent RootParent
 function Client_PresentConfigureUI(rootParent)
   -- set initial value to whatever is stored, or 33% if nothing is stored
   local initialPercent = Mod.Settings.PercentPlayers;
